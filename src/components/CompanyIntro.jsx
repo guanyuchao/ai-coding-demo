@@ -4,9 +4,10 @@ const CompanyIntro = () => {
       <div className="absolute inset-0 bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900">
         <div className="absolute inset-0 opacity-30">
           <img
-            src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=80"
+            src="https://picsum.photos/1920/1080?random=10"
             alt="背景"
             className="w-full h-full object-cover"
+            onError={(e) => { e.target.style.display = 'none' }}
           />
         </div>
       </div>
